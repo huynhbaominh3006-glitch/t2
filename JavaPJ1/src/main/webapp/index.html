@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Email List</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0f2f5;
+            background-image: linear-gradient(45deg, #f3f3f3 25%, transparent 25%),
+                            linear-gradient(-45deg, #f3f3f3 25%, transparent 25%),
+                            linear-gradient(45deg, transparent 75%, #f3f3f3 75%),
+                            linear-gradient(-45deg, transparent 75%, #f3f3f3 75%);
+            background-size: 20px 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+            margin: 20px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        }
+
+        label {
+            margin-top: 12px;
+            color: #34495e;
+            font-weight: 500;
+        }
+
+        input[type="text"], input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+
+        input[type="text"]:focus, input[type="email"]:focus {
+            outline: none;
+            border-color: #3498db;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Join our email list</h1>
+
+        <form action="emailList" method="post">
+            <input type="hidden" name="action" value="add">
+
+            <label>Email</label>
+            <input type="email" name="email" required placeholder="Enter your email">
+
+            <label>First Name</label>
+            <input type="text" name="firstName" required placeholder="Enter your first name">
+
+            <label>Last Name</label>
+            <input type="text" name="lastName" required placeholder="Enter your last name">
+
+            <button type="submit">Join now</button>
+        </form>
+    </div>
+</body>
+</html>
